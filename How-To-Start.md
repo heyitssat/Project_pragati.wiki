@@ -1,4 +1,3 @@
-# HOW TO START
 
 First you need to install localhost server to open all php scripts on your system. We have used LAMP server as we worked on linux.
 XAMPP or WAMP can be used by windows user.
